@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <center>
+        <nav>
+            <a class="text-black link-offset-2 link-underline link-underline-opacity-0"
+                href="FormulirPendaftaran.html">Formulir Pendaftaran</a>
+            <a class="text-black link-offset-2 link-underline link-underline-opacity-0" href="TabelPeserta.html">Tabel
+                Peserta</a>
+        </nav>
+        <hr>
+        <h1 class="p-3 mb-2 bg-warning text-dark text-center">Formulir Pendaftaran</h1>
+        <hr>
+    </center>
+    <form action="DataPeserta.html" method="post">
+        <fieldset class="container warna_satu">
+            <div class="row">
+                <h4>Data Pribadi</h4>
+                <div class="col">Nama</div>
+                <input class="col" type="text">
+            </div>
+            <br>
+            <div class="row">
+                <div class="form-check-label">Jenis Kelamin</div>
+                <input class="form-check-input" type="radio" name="jkelamin" id="jkelamin" value="laki-laki"> laki-laki
+                <input class="form-check-input" type="radio" name="jkelamin" id="jkelamin" value="perempuan"> perempuan
+            </div>
+            <br>
+            <div class="row">
+                <div class="col">Agama</div>
+                <select class="col" name="agama" id="agama">
+                    <optgroup label="Agama Mayoritas">
+                        <option value="islam">Islam</option>
+                        <option value="kristen">Kristen</option>
+                        <option value="katolik">Katolik</option>
+                    </optgroup>
+                    <optgroup label="Agama Lain">
+                        <option value="hindu">Hindu</option>
+                        <option value="budha">Budha</option>
+                    </optgroup>
+                </select>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col">Tempat Lahir</div>
+                <input class="col" type="text">
+            </div>
+            <br>
+            <div class="row">
+                <div class="col">Tanggal Lahir</div>
+                <input class="col" type="date">
+            </div>
+            <br>
+            <div class="row">
+                <div class="col">Alamat</div>
+                <textarea class="col height: 500; width: 200;" name="alamat" id="alamat"></textarea>
+            </div>
+            <br>
+        </fieldset>
+        <br>
+        <hr>
+        <fieldset class="container warna_dua">
+            <div class="row">
+                <h4>Pendidikan</h4>
+                <div>SD</div>
+                <input class="col" type="text">
+                <p class="col">Masuk</p>
+                <input class="col" type="date">
+                <p class="col">Keluar</p>
+                <input class="col" type="date">
+                <br>
+                <div>SMP</div>
+                <input class="col" type="text">
+                <p class="col">Masuk</p>
+                <input class="col" type="date">
+                <p class="col">Keluar</p>
+                <input class="col" type="date">
+                <br>
+                <div>SMA</div>
+                <input class="col" type="text">
+                <p class="col">Masuk</p>
+                <input class="col" type="date">
+                <p class="col">Keluar</p>
+                <input class="col" type="date">
+            </div>
+        </fieldset>
+        <br>
+        <hr>
+        <fieldset class="container warna_satu">
+            <h4>Pelatihan</h4>
+            <div class="row">Minat</div>
+            <input class="col" type="checkbox"> HTML
+            <input class="col" type="checkbox"> CSS
+            <input class="col" type="checkbox"> JavaScript
+            <input class="col" type="checkbox"> PHP
+            <div class="row">Kompetensi</div>
+            <input class="col" type="checkbox"> HTML
+            <input class="col" type="checkbox"> CSS
+            <input class="col" type="checkbox"> JavaScript
+            <input class="col" type="checkbox"> PHP
+        </fieldset>
+        <br>
+        <hr>
+        <fieldset class="container warna_dua">
+            <h4>Pilih Jurusan</h4>
+            <div class="col">
+                <select class="col" name="jurusan" id="jurusan">
+                <optgroup label="Teknik">
+                    <option value="Informatika">Teknik Informatika</option>
+                    <option value="Elektro">Teknik Elektro</option>
+                    <option value="Industri">Teknik Industri</option>
+                    <option value="Sipil">Teknik Sipil</option>
+                </optgroup>
+                <optgroup label="Ekonomi">
+                    <option value="Akuntansi">Akuntansi</option>
+                    <option value="Mamajemen">Manajemen</option>
+                    <option value="Perbankan">Perbankan</option>
+                    <option value="Digital">Digital Bisnis</option>
+                </optgroup>
+            </select>
+            </div>
+        </fieldset>
+        <br>
+        <hr>
+        <button type="button" class="btn btn-primary">Submit</button>
+<button type="button" class="btn btn-danger">Reset</button>
+    </form>
+    </nav>
+    <div class="footer text-center text-white bg-dark p-3">
+        <p>&copy2025 Tasya Azizah</p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

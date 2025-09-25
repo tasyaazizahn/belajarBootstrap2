@@ -1,0 +1,33 @@
+body {
+    background-color: #F7D564;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body fieldset .warna_satu {
+    background-color: purple;
+}
+
+body fieldset .warna_dua {
+    background-color: pink;
+}
+
+h1, legend, label{
+    color: white;
+}
+
+fieldset {
+    padding: 50px;
+}
+
+table {
+    border: 1;
+    color: white;
+}
+
+tr {
+    padding: 30px;
+}
+
+tr .header {
+    font-size: 20px;
+}
